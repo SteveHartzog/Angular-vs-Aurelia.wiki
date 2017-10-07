@@ -1,1 +1,1 @@
-[[Aurelia vs Angular.pdf]]
+[[https://github.com/SteveHartzog/Angular-vs-Aurelia/blob/master/Aurelia%20vs%20Angular.pdf]]
